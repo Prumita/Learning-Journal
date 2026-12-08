@@ -128,3 +128,47 @@ Transformed data
 |Dashboard accuracy and accessibility	|Product Manager|
 |Contract termination and data disposal	|Agreed between GreenStack and client, subject to legal obligations|
 |Legal and regulatory compliance	|Appropriate legal/compliance oversight|
+
+
+### AWS Sustainability Pillar
+
+|Principle|Description|
+|-|-|
+|Understand your impact|Track carbon and energy usage (e.g., with dashboards or usage estimates)|
+|Set sustainability goals|Align workload decisions with ESG or organisational targets|
+|Maximise utilisation|Use auto-scaling, serverless, and spot instances to avoid overprovisioning|
+|Optimise data storage|Apply compression, partitioning, and lifecycle policies|
+|Use energy-efficient regions|Choose cloud regions powered by renewables|
+|Optimise over time|Continuously monitor and improve workloads based on usage and emissions|
+|Reduce downstream impact|Avoid passing inefficiency to consumers or downstream systems|
+
+### Microsoft Case Study
+
+Microsoft aim to be carbon negative by 2030 and have committed to removing all historical emissions by 2050. The role of technology in this aim includes the following:
+
+• Emissions dashboards
+• AI-powered sustainability analytics
+• Open environmental data platforms
+
+### Google case study
+
+To achieve this, Google use advanced AI models, real-time energy data, and carbon-aware scheduling to shift workloads to times and locations where the grid is cleanest. The role of technology in this initiative includes the following:
+
+• Real-time carbon-aware workload scheduling
+• Grid carbon data integration
+• Forecasting clean energy availability
+
+|Case Study| Strategy of Initiative| Why it Worked| Could this work for Greenstack|
+|-|-|-|-|
+|Microsoft|Emissions dashboards| Internal use at microsoft helped them to track their progress| Yes, there's a desire from Greenstack to have sustainability reporting and the head of sustainability oculd get behind this|
+|Microsoft|AI-powered sustainabiity analytics| Customers could automate sustainability reporting and decision making| Sure that's great|
+|Microsoft| Open environmental data platforms | Sustainability can be a platform, not just a project | Means customers can better benefit from this so yes GreenStack could look to take this on|
+|Google| Real time carbon-aware workload scheduling | can reduce emissions| potentially, got batch data here so could look at carbon-aware factors to decide when to process the batch|
+|Google| Grid carbon data integration| Let's them track where geographically at the moment there is more carbon vs clean energy I think, and shift their workloads to reduce carbon use | Yeah totally, Greenstack wants to be multi-region and run in several areas so could do this|
+Google| Forecasting clean energy availability | Again supports with the shifting things around and anticipating where the best place is to run workloads | Yep, would be great and google's open sharing means this could potentially be easy to take advantage of|
+
+Key questions:  
+• What ideas could be piloted quickly?  
+• What would need adaptation?  
+• What barriers (skills, resources, buy-in) might exist?  
+
