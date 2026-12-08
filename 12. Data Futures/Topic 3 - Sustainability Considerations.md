@@ -47,13 +47,13 @@ GreenStack is positioning itself as a leader in responsible data engineering.
 
 Stakeholders have different priorities:  
 |Role  |Concerns  |
-------
+|--|----|
 |CTO  |Innovation, reputation, cloud cost optimisation  |
 |Head of Sustainability  | Emissions tracking, green design, audit-readiness  |
 |Data Engineering Lead  | Technical feasibility, pipeline efficiency, developer workflows  |
 |Product Manager  |User experience, accessibility, feature rollout timelines  |
 |Clients  |Want dashboards that show their own impact; expect ESG compliance  |
------
+
 
 Constraints and Considerations  
 • Platform must be launched within 6 months  
